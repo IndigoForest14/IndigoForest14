@@ -1,16 +1,23 @@
-## Hi there 👋
+# Yo, I'm IndigoForest14 🎯
 
-<!--
-**IndigoForest14/IndigoForest14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Python & PyTorch
 
-Here are some ideas to get you started:
+I'm a systems programmer. Programmer by day, tinkerer by night. Writing from Auckland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## On my radar
+
+- self-hosting
+- testing
+- web performance
+
+## Daily drivers
+
+- Java & Kotlin
+- HTML & CSS
+- Lua
+- Perl
+- C++
+- Python & SQL
+- TypeScript, React & Node.js
+
+_Thanks for stopping by!_
